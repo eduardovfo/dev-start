@@ -1,0 +1,22 @@
+<svg
+  width="720"
+  height="160"
+  viewBox="0 0 720 160"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <g transform="translate(60 80)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M40 -25 L0 0 L40 25" stroke="#3B82F6" stroke-width="10" />
+    <path d="M70 -25 L110 0 L70 25" stroke="#10B981" stroke-width="10" />
+  </g>
+  <text
+    x="200"
+    y="80"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="64"
+    font-weight="600"
+    fill="#0F172A"
+    dominant-baseline="middle"
+  >
+    DevStart
+  </text>
+</svg>
